@@ -1,0 +1,23 @@
+.board{
+    display: grid;
+    height: 300px;
+    width: 300px;
+    place-items: top;
+    grid-template-columns: 100px 100px 100px;
+    grid-template-rows: 1fr 1fr 1fr;
+    border: 1px solid black;
+    box-shadow: 0.5px 10px 10px;
+    
+} 
+/* Isso pega o PRIMEIRO quadrado */
+.board button {
+    /* OBRIGA o botão a encher o buraco do Grid, mesmo vazio */
+    
+    
+    /* Se o height: 100% falhar, força um tamanho mínimo na marra */
+    /* min-height: 50px; <--- Use isso só se o de cima não funcionar */
+    
+    border: 1px solid black; /* Garante que a borda apareça */
+    background: white;
+    border-radius: 0;
+}
