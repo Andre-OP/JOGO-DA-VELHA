@@ -1,15 +1,15 @@
 import { useState } from 'react'
-import Board from './Board.jsx'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import Profiles from './components/Profiles.jsx'
+import FilterableProductTable from './components/FilterableProductTable.jsx'
 import './App.css'
 
 function App() {
   const [count, setCount] = useState(0)
+  const [render, setrender] =useState(0)
 
   return (
     <>
-      <Board></Board>
+      {render == 1 ? <FilterableProductTable render={render} setrender={setrender}/>:<Profiles render={render} setrender={setrender}/>}
     </>
   )
 }
